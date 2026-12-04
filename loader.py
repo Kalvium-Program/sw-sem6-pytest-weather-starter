@@ -16,7 +16,7 @@ def parse_rows(path):
 def write_rows(conn, rows):
     with conn.cursor() as cur:
         cur.executemany(
-            """INSERT INTO lab_records (station_id, measure)
+            """INSERT INTO pg_temp.lab_records (station_id, measure)
                VALUES (%s, %s)
                ON CONFLICT (station_id) DO UPDATE SET measure = EXCLUDED.measure""",
             rows,
