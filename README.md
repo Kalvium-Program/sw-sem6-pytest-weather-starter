@@ -29,7 +29,7 @@ including the one that protects explicit zero.
 
 ```bash
 python -m pytest -q --tb=short tests/test_parser.py
-python -m pytest -q -v
+python -m pytest -v
 ```
 
 Expect `1 failed, 2 passed` before the fix, then `3 passed` for the parser
